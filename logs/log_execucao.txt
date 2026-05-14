@@ -1,0 +1,436 @@
+[2026-05-13 12:30:44] Início da execução.
+[2026-05-13 12:30:44] PROJECT_DIR = <PROJECT_DIR>
+[2026-05-13 12:30:44] ANOS_INCRA = 2017, 2022, 2024
+[2026-05-13 12:30:44] ANO_FISCAL = 2023
+[2026-05-13 12:30:44] ANOS_PUBLICOS_ALVO = 2017, 2022, 2023, 2024
+[2026-05-13 12:30:44] USE_INTERPOLATED_PIB_CONTROLS = TRUE
+[2026-05-13 12:30:44] GEOBR_OK = TRUE | SF_OK = TRUE | SPDEP_OK = TRUE | SAR_OK = TRUE
+[2026-05-13 12:30:44] MÓDULO 2 — ETL VTI INCRA.
+[2026-05-13 12:30:44]   Workbook INCRA: <PROJECT_ROOT>/VTN INCRA.xlsx
+[2026-05-13 12:30:50] MÓDULO 3 — ETL VTN Fiscal.
+[2026-05-13 12:30:56]   Processando fonte fiscal: Table 1
+[2026-05-13 12:31:05]   Processando fonte fiscal: Table 2
+[2026-05-13 12:31:45]   Processando fonte fiscal: Table 3
+[2026-05-13 12:31:49]   Processando fonte fiscal: Table 4
+[2026-05-13 12:31:51]   Processando fonte fiscal: Table 5
+[2026-05-13 12:31:53]   Processando fonte fiscal: Table 6
+[2026-05-13 12:32:11]   Processando fonte fiscal: Table 7
+[2026-05-13 12:32:15]   Processando fonte fiscal: Table 8
+[2026-05-13 12:32:16]   Processando fonte fiscal: Table 9
+[2026-05-13 12:32:24]   Processando fonte fiscal: Table 10
+[2026-05-13 12:32:26]   Processando fonte fiscal: Table 11
+[2026-05-13 12:32:54]   Processando fonte fiscal: Table 12
+[2026-05-13 12:33:21] MÓDULO 4 — Download SIDRA v8.
+[2026-05-13 12:33:22]   PAM — ano 2017
+[2026-05-13 12:33:22]     UF 11 | chunks = 1
+[2026-05-13 12:33:33]     UF 12 | chunks = 1
+[2026-05-13 12:33:36]     UF 13 | chunks = 1
+[2026-05-13 12:33:43]     UF 14 | chunks = 1
+[2026-05-13 12:33:45]     UF 15 | chunks = 2
+[2026-05-13 12:34:07]     UF 16 | chunks = 1
+[2026-05-13 12:34:10]     UF 17 | chunks = 2
+[2026-05-13 12:34:29]     UF 21 | chunks = 3
+[2026-05-13 12:34:59]     UF 22 | chunks = 3
+[2026-05-13 12:35:30]     UF 23 | chunks = 3
+[2026-05-13 12:35:57]     UF 24 | chunks = 3
+[2026-05-13 12:36:21]     UF 25 | chunks = 3
+[2026-05-13 12:36:52]     UF 26 | chunks = 3
+[2026-05-13 12:37:16]     UF 27 | chunks = 2
+[2026-05-13 12:37:26]     UF 28 | chunks = 1
+[2026-05-13 12:37:36]     UF 29 | chunks = 6
+[2026-05-13 12:38:35]     UF 31 | chunks = 11
+[2026-05-13 12:40:31]     UF 32 | chunks = 1
+[2026-05-13 12:40:43]     UF 33 | chunks = 2
+[2026-05-13 12:40:57]     UF 35 | chunks = 9
+[2026-05-13 12:42:27]     UF 41 | chunks = 5
+[2026-05-13 12:43:24]     UF 42 | chunks = 4
+[2026-05-13 12:44:06]     UF 43 | chunks = 7
+[2026-05-13 12:45:18]     UF 50 | chunks = 1
+[2026-05-13 12:45:28]     UF 51 | chunks = 2
+[2026-05-13 12:45:48]     UF 52 | chunks = 4
+[2026-05-13 12:46:23]     UF 53 | chunks = 1
+[2026-05-13 12:46:23]   PAM — ano 2022
+[2026-05-13 12:46:23]     UF 11 | chunks = 1
+[2026-05-13 12:46:31]     UF 12 | chunks = 1
+[2026-05-13 12:46:35]     UF 13 | chunks = 1
+[2026-05-13 12:46:44]     UF 14 | chunks = 1
+[2026-05-13 12:46:47]     UF 15 | chunks = 2
+[2026-05-13 12:47:07]     UF 16 | chunks = 1
+[2026-05-13 12:47:10]     UF 17 | chunks = 2
+[2026-05-13 12:47:29]     UF 21 | chunks = 3
+[2026-05-13 12:48:00]     UF 22 | chunks = 3
+[2026-05-13 12:48:27]     UF 23 | chunks = 3
+[2026-05-13 12:48:55]     UF 24 | chunks = 3
+[2026-05-13 12:49:17]     UF 25 | chunks = 3
+[2026-05-13 12:49:43]     UF 26 | chunks = 3
+[2026-05-13 12:50:09]     UF 27 | chunks = 2
+[2026-05-13 12:50:24]     UF 28 | chunks = 1
+[2026-05-13 12:50:34]     UF 29 | chunks = 6
+[2026-05-13 12:51:28]     UF 31 | chunks = 11
+[2026-05-13 12:53:24]     UF 32 | chunks = 1
+[2026-05-13 12:53:35]     UF 33 | chunks = 2
+[2026-05-13 12:53:47]     UF 35 | chunks = 9
+[2026-05-13 12:54:54]     UF 41 | chunks = 5
+[2026-05-13 12:55:29]     UF 42 | chunks = 4
+[2026-05-13 12:55:56]     UF 43 | chunks = 7
+[2026-05-13 12:56:41]     UF 50 | chunks = 1
+[2026-05-13 12:56:49]     UF 51 | chunks = 2
+[2026-05-13 12:57:01]     UF 52 | chunks = 4
+[2026-05-13 12:57:29]     UF 53 | chunks = 1
+[2026-05-13 12:57:29]   PAM — ano 2023
+[2026-05-13 12:57:29]     UF 11 | chunks = 1
+[2026-05-13 12:57:34]     UF 12 | chunks = 1
+[2026-05-13 12:57:37]     UF 13 | chunks = 1
+[2026-05-13 12:57:43]     UF 14 | chunks = 1
+[2026-05-13 12:57:45]     UF 15 | chunks = 2
+[2026-05-13 12:57:59]     UF 16 | chunks = 1
+[2026-05-13 12:58:01]     UF 17 | chunks = 2
+[2026-05-13 12:58:15]     UF 21 | chunks = 3
+[2026-05-13 12:58:36]     UF 22 | chunks = 3
+[2026-05-13 12:58:57]     UF 23 | chunks = 3
+[2026-05-13 12:59:15]     UF 24 | chunks = 3
+[2026-05-13 12:59:32]     UF 25 | chunks = 3
+[2026-05-13 12:59:54]     UF 26 | chunks = 3
+[2026-05-13 13:00:11]     UF 27 | chunks = 2
+[2026-05-13 13:00:21]     UF 28 | chunks = 1
+[2026-05-13 13:00:28]     UF 29 | chunks = 6
+[2026-05-13 13:01:09]     UF 31 | chunks = 11
+[2026-05-13 13:02:32]     UF 32 | chunks = 1
+[2026-05-13 13:02:40]     UF 33 | chunks = 2
+[2026-05-13 13:02:49]     UF 35 | chunks = 9
+[2026-05-13 13:03:51]     UF 41 | chunks = 5
+[2026-05-13 13:04:29]     UF 42 | chunks = 4
+[2026-05-13 13:04:58]     UF 43 | chunks = 7
+[2026-05-13 13:05:47]     UF 50 | chunks = 1
+[2026-05-13 13:05:55]     UF 51 | chunks = 2
+[2026-05-13 13:06:09]     UF 52 | chunks = 4
+[2026-05-13 13:06:34]     UF 53 | chunks = 1
+[2026-05-13 13:06:34]   PAM — ano 2024
+[2026-05-13 13:06:34]     UF 11 | chunks = 1
+[2026-05-13 13:06:40]     UF 12 | chunks = 1
+[2026-05-13 13:06:42]     UF 13 | chunks = 1
+[2026-05-13 13:06:48]     UF 14 | chunks = 1
+[2026-05-13 13:06:50]     UF 15 | chunks = 2
+[2026-05-13 13:07:05]     UF 16 | chunks = 1
+[2026-05-13 13:07:08]     UF 17 | chunks = 2
+[2026-05-13 13:07:21]     UF 21 | chunks = 3
+[2026-05-13 13:07:42]     UF 22 | chunks = 3
+[2026-05-13 13:08:05]     UF 23 | chunks = 3
+[2026-05-13 13:08:25]     UF 24 | chunks = 3
+[2026-05-13 13:08:42]     UF 25 | chunks = 3
+[2026-05-13 13:09:04]     UF 26 | chunks = 3
+[2026-05-13 13:09:22]     UF 27 | chunks = 2
+[2026-05-13 13:09:34]     UF 28 | chunks = 1
+[2026-05-13 13:09:41]     UF 29 | chunks = 6
+[2026-05-13 13:10:23]     UF 31 | chunks = 11
+[2026-05-13 13:11:45]     UF 32 | chunks = 1
+[2026-05-13 13:11:53]     UF 33 | chunks = 2
+[2026-05-13 13:12:03]     UF 35 | chunks = 9
+[2026-05-13 13:13:06]     UF 41 | chunks = 5
+[2026-05-13 13:13:44]     UF 42 | chunks = 4
+[2026-05-13 13:14:13]     UF 43 | chunks = 7
+[2026-05-13 13:15:02]     UF 50 | chunks = 1
+[2026-05-13 13:15:10]     UF 51 | chunks = 2
+[2026-05-13 13:15:24]     UF 52 | chunks = 4
+[2026-05-13 13:15:47]     UF 53 | chunks = 1
+[2026-05-13 13:15:49]   PIB — ano 2017
+[2026-05-13 13:15:49]     UF 11 | chunks = 1
+[2026-05-13 13:15:49]       variável 37
+[2026-05-13 13:15:50]       variável 513
+[2026-05-13 13:15:50]     UF 12 | chunks = 1
+[2026-05-13 13:15:50]       variável 37
+[2026-05-13 13:15:50]       variável 513
+[2026-05-13 13:15:51]     UF 13 | chunks = 1
+[2026-05-13 13:15:51]       variável 37
+[2026-05-13 13:15:51]       variável 513
+[2026-05-13 13:15:51]     UF 14 | chunks = 1
+[2026-05-13 13:15:51]       variável 37
+[2026-05-13 13:15:52]       variável 513
+[2026-05-13 13:15:52]     UF 15 | chunks = 1
+[2026-05-13 13:15:52]       variável 37
+[2026-05-13 13:15:52]       variável 513
+[2026-05-13 13:15:53]     UF 16 | chunks = 1
+[2026-05-13 13:15:53]       variável 37
+[2026-05-13 13:15:53]       variável 513
+[2026-05-13 13:15:53]     UF 17 | chunks = 1
+[2026-05-13 13:15:53]       variável 37
+[2026-05-13 13:15:54]       variável 513
+[2026-05-13 13:15:54]     UF 21 | chunks = 2
+[2026-05-13 13:15:54]       variável 37
+[2026-05-13 13:15:55]       variável 513
+[2026-05-13 13:15:55]       variável 37
+[2026-05-13 13:15:56]       variável 513
+[2026-05-13 13:15:56]     UF 22 | chunks = 2
+[2026-05-13 13:15:56]       variável 37
+[2026-05-13 13:15:57]       variável 513
+[2026-05-13 13:15:57]       variável 37
+[2026-05-13 13:15:57]       variável 513
+[2026-05-13 13:15:58]     UF 23 | chunks = 2
+[2026-05-13 13:15:58]       variável 37
+[2026-05-13 13:15:58]       variável 513
+[2026-05-13 13:15:59]       variável 37
+[2026-05-13 13:15:59]       variável 513
+[2026-05-13 13:16:00]     UF 24 | chunks = 2
+[2026-05-13 13:16:00]       variável 37
+[2026-05-13 13:16:00]       variável 513
+[2026-05-13 13:16:01]       variável 37
+[2026-05-13 13:16:01]       variável 513
+[2026-05-13 13:16:01]     UF 25 | chunks = 2
+[2026-05-13 13:16:01]       variável 37
+[2026-05-13 13:16:02]       variável 513
+[2026-05-13 13:16:02]       variável 37
+[2026-05-13 13:16:03]       variável 513
+[2026-05-13 13:16:03]     UF 26 | chunks = 2
+[2026-05-13 13:16:03]       variável 37
+[2026-05-13 13:16:04]       variável 513
+[2026-05-13 13:16:04]       variável 37
+[2026-05-13 13:16:04]       variável 513
+[2026-05-13 13:16:05]     UF 27 | chunks = 1
+[2026-05-13 13:16:05]       variável 37
+[2026-05-13 13:16:05]       variável 513
+[2026-05-13 13:16:06]     UF 28 | chunks = 1
+[2026-05-13 13:16:06]       variável 37
+[2026-05-13 13:16:06]       variável 513
+[2026-05-13 13:16:07]     UF 29 | chunks = 3
+[2026-05-13 13:16:07]       variável 37
+[2026-05-13 13:16:07]       variável 513
+[2026-05-13 13:16:08]       variável 37
+[2026-05-13 13:16:08]       variável 513
+[2026-05-13 13:16:09]       variável 37
+[2026-05-13 13:16:09]       variável 513
+[2026-05-13 13:16:10]     UF 31 | chunks = 6
+[2026-05-13 13:16:10]       variável 37
+[2026-05-13 13:16:10]       variável 513
+[2026-05-13 13:16:11]       variável 37
+[2026-05-13 13:16:11]       variável 513
+[2026-05-13 13:16:12]       variável 37
+[2026-05-13 13:16:12]       variável 513
+[2026-05-13 13:16:13]       variável 37
+[2026-05-13 13:16:13]       variável 513
+[2026-05-13 13:16:14]       variável 37
+[2026-05-13 13:16:14]       variável 513
+[2026-05-13 13:16:15]       variável 37
+[2026-05-13 13:16:16]       variável 513
+[2026-05-13 13:16:16]     UF 32 | chunks = 1
+[2026-05-13 13:16:16]       variável 37
+[2026-05-13 13:16:17]       variável 513
+[2026-05-13 13:16:18]     UF 33 | chunks = 1
+[2026-05-13 13:16:18]       variável 37
+[2026-05-13 13:16:18]       variável 513
+[2026-05-13 13:16:19]     UF 35 | chunks = 5
+[2026-05-13 13:16:19]       variável 37
+[2026-05-13 13:16:19]       variável 513
+[2026-05-13 13:16:20]       variável 37
+[2026-05-13 13:16:20]       variável 513
+[2026-05-13 13:16:21]       variável 37
+[2026-05-13 13:16:21]       variável 513
+[2026-05-13 13:16:22]       variável 37
+[2026-05-13 13:16:22]       variável 513
+[2026-05-13 13:16:23]       variável 37
+[2026-05-13 13:16:23]       variável 513
+[2026-05-13 13:16:23]     UF 41 | chunks = 3
+[2026-05-13 13:16:23]       variável 37
+[2026-05-13 13:16:24]       variável 513
+[2026-05-13 13:16:24]       variável 37
+[2026-05-13 13:16:25]       variável 513
+[2026-05-13 13:16:25]       variável 37
+[2026-05-13 13:16:26]       variável 513
+[2026-05-13 13:16:26]     UF 42 | chunks = 2
+[2026-05-13 13:16:26]       variável 37
+[2026-05-13 13:16:27]       variável 513
+[2026-05-13 13:16:27]       variável 37
+[2026-05-13 13:16:28]       variável 513
+[2026-05-13 13:16:28]     UF 43 | chunks = 4
+[2026-05-13 13:16:28]       variável 37
+[2026-05-13 13:16:29]       variável 513
+[2026-05-13 13:16:32]       variável 37
+[2026-05-13 13:16:33]       variável 513
+[2026-05-13 13:16:33]       variável 37
+[2026-05-13 13:16:34]       variável 513
+[2026-05-13 13:16:34]       variável 37
+[2026-05-13 13:16:35]       variável 513
+[2026-05-13 13:16:35]     UF 50 | chunks = 1
+[2026-05-13 13:16:35]       variável 37
+[2026-05-13 13:16:35]       variável 513
+[2026-05-13 13:16:36]     UF 51 | chunks = 1
+[2026-05-13 13:16:36]       variável 37
+[2026-05-13 13:16:36]       variável 513
+[2026-05-13 13:16:37]     UF 52 | chunks = 2
+[2026-05-13 13:16:37]       variável 37
+[2026-05-13 13:16:37]       variável 513
+[2026-05-13 13:16:38]       variável 37
+[2026-05-13 13:16:38]       variável 513
+[2026-05-13 13:16:39]     UF 53 | chunks = 1
+[2026-05-13 13:16:39]       variável 37
+[2026-05-13 13:16:39]       variável 513
+[2026-05-13 13:16:40]   PIB — ano 2021
+[2026-05-13 13:16:40]     UF 11 | chunks = 1
+[2026-05-13 13:16:40]       variável 37
+[2026-05-13 13:16:40]       variável 513
+[2026-05-13 13:16:40]     UF 12 | chunks = 1
+[2026-05-13 13:16:40]       variável 37
+[2026-05-13 13:16:41]       variável 513
+[2026-05-13 13:16:41]     UF 13 | chunks = 1
+[2026-05-13 13:16:41]       variável 37
+[2026-05-13 13:16:42]       variável 513
+[2026-05-13 13:16:42]     UF 14 | chunks = 1
+[2026-05-13 13:16:42]       variável 37
+[2026-05-13 13:16:42]       variável 513
+[2026-05-13 13:16:43]     UF 15 | chunks = 1
+[2026-05-13 13:16:43]       variável 37
+[2026-05-13 13:16:43]       variável 513
+[2026-05-13 13:16:44]     UF 16 | chunks = 1
+[2026-05-13 13:16:44]       variável 37
+[2026-05-13 13:16:44]       variável 513
+[2026-05-13 13:16:44]     UF 17 | chunks = 1
+[2026-05-13 13:16:44]       variável 37
+[2026-05-13 13:16:45]       variável 513
+[2026-05-13 13:16:46]     UF 21 | chunks = 2
+[2026-05-13 13:16:46]       variável 37
+[2026-05-13 13:16:46]       variável 513
+[2026-05-13 13:16:47]       variável 37
+[2026-05-13 13:16:47]       variável 513
+[2026-05-13 13:16:47]     UF 22 | chunks = 2
+[2026-05-13 13:16:47]       variável 37
+[2026-05-13 13:16:48]       variável 513
+[2026-05-13 13:16:48]       variável 37
+[2026-05-13 13:16:49]       variável 513
+[2026-05-13 13:16:49]     UF 23 | chunks = 2
+[2026-05-13 13:16:49]       variável 37
+[2026-05-13 13:16:50]       variável 513
+[2026-05-13 13:16:50]       variável 37
+[2026-05-13 13:16:51]       variável 513
+[2026-05-13 13:16:51]     UF 24 | chunks = 2
+[2026-05-13 13:16:51]       variável 37
+[2026-05-13 13:16:52]       variável 513
+[2026-05-13 13:16:52]       variável 37
+[2026-05-13 13:16:53]       variável 513
+[2026-05-13 13:16:53]     UF 25 | chunks = 2
+[2026-05-13 13:16:53]       variável 37
+[2026-05-13 13:16:54]       variável 513
+[2026-05-13 13:16:54]       variável 37
+[2026-05-13 13:16:54]       variável 513
+[2026-05-13 13:16:55]     UF 26 | chunks = 2
+[2026-05-13 13:16:55]       variável 37
+[2026-05-13 13:16:55]       variável 513
+[2026-05-13 13:16:56]       variável 37
+[2026-05-13 13:16:56]       variável 513
+[2026-05-13 13:16:57]     UF 27 | chunks = 1
+[2026-05-13 13:16:57]       variável 37
+[2026-05-13 13:16:57]       variável 513
+[2026-05-13 13:16:58]     UF 28 | chunks = 1
+[2026-05-13 13:16:58]       variável 37
+[2026-05-13 13:16:58]       variável 513
+[2026-05-13 13:16:58]     UF 29 | chunks = 3
+[2026-05-13 13:16:58]       variável 37
+[2026-05-13 13:16:59]       variável 513
+[2026-05-13 13:17:00]       variável 37
+[2026-05-13 13:17:00]       variável 513
+[2026-05-13 13:17:01]       variável 37
+[2026-05-13 13:17:01]       variável 513
+[2026-05-13 13:17:01]     UF 31 | chunks = 6
+[2026-05-13 13:17:01]       variável 37
+[2026-05-13 13:17:02]       variável 513
+[2026-05-13 13:17:02]       variável 37
+[2026-05-13 13:17:03]       variável 513
+[2026-05-13 13:17:04]       variável 37
+[2026-05-13 13:17:04]       variável 513
+[2026-05-13 13:17:05]       variável 37
+[2026-05-13 13:17:05]       variável 513
+[2026-05-13 13:17:06]       variável 37
+[2026-05-13 13:17:07]       variável 513
+[2026-05-13 13:17:08]       variável 37
+[2026-05-13 13:17:09]       variável 513
+[2026-05-13 13:17:09]     UF 32 | chunks = 1
+[2026-05-13 13:17:09]       variável 37
+[2026-05-13 13:17:09]       variável 513
+[2026-05-13 13:17:10]     UF 33 | chunks = 1
+[2026-05-13 13:17:10]       variável 37
+[2026-05-13 13:17:11]       variável 513
+[2026-05-13 13:17:11]     UF 35 | chunks = 5
+[2026-05-13 13:17:11]       variável 37
+[2026-05-13 13:17:12]       variável 513
+[2026-05-13 13:17:12]       variável 37
+[2026-05-13 13:17:13]       variável 513
+[2026-05-13 13:17:13]       variável 37
+[2026-05-13 13:17:14]       variável 513
+[2026-05-13 13:17:14]       variável 37
+[2026-05-13 13:17:15]       variável 513
+[2026-05-13 13:17:16]       variável 37
+[2026-05-13 13:17:16]       variável 513
+[2026-05-13 13:17:16]     UF 41 | chunks = 3
+[2026-05-13 13:17:16]       variável 37
+[2026-05-13 13:17:17]       variável 513
+[2026-05-13 13:17:17]       variável 37
+[2026-05-13 13:17:18]       variável 513
+[2026-05-13 13:17:18]       variável 37
+[2026-05-13 13:17:19]       variável 513
+[2026-05-13 13:17:19]     UF 42 | chunks = 2
+[2026-05-13 13:17:19]       variável 37
+[2026-05-13 13:17:20]       variável 513
+[2026-05-13 13:17:20]       variável 37
+[2026-05-13 13:17:21]       variável 513
+[2026-05-13 13:17:21]     UF 43 | chunks = 4
+[2026-05-13 13:17:21]       variável 37
+[2026-05-13 13:17:22]       variável 513
+[2026-05-13 13:17:23]       variável 37
+[2026-05-13 13:17:23]       variável 513
+[2026-05-13 13:17:24]       variável 37
+[2026-05-13 13:17:24]       variável 513
+[2026-05-13 13:17:25]       variável 37
+[2026-05-13 13:17:25]       variável 513
+[2026-05-13 13:17:26]     UF 50 | chunks = 1
+[2026-05-13 13:17:26]       variável 37
+[2026-05-13 13:17:26]       variável 513
+[2026-05-13 13:17:27]     UF 51 | chunks = 1
+[2026-05-13 13:17:27]       variável 37
+[2026-05-13 13:17:27]       variável 513
+[2026-05-13 13:17:28]     UF 52 | chunks = 2
+[2026-05-13 13:17:28]       variável 37
+[2026-05-13 13:17:28]       variável 513
+[2026-05-13 13:17:29]       variável 37
+[2026-05-13 13:17:29]       variável 513
+[2026-05-13 13:17:30]     UF 53 | chunks = 1
+[2026-05-13 13:17:30]       variável 37
+[2026-05-13 13:17:30]       variável 513
+[2026-05-13 13:17:35] MÓDULO 5 — Construção das bases analíticas.
+[2026-05-13 13:17:40] Arquivo final escrito: resultados/cobertura_geral.csv
+[2026-05-13 13:17:40] MÓDULO 6 — Tabelas, gráficos e modelos.
+[2026-05-13 13:17:51] Arquivo final escrito: resultados/modelos_bloco_a_coeficientes.csv
+[2026-05-13 13:17:56] Falha ao escrever HTML de modelos em <PROJECT_DIR>/resultados/modelos_bloco_a: `modelsummary could not extract the required information from a model of class
+  "fixest". The package tried a sequence of 2 helper functions to extract estimates:
+  
+  parameters::parameters(model)
+  broom::tidy(model)
+  
+  To draw a table, one of these commands must return a `data.frame` with a column named
+  "term". The `modelsummary` website explains how to summarize unsupported models or add
+  support for new models yourself: https://modelsummary.com/vignettes/modelsummary.html
+  
+  These errors messages were generated during extraction:
+  
+  `parameters::parameters(model)` did not return a valid data.frame.
+`broom::tidy(model)` did not return a valid data.frame.
+[2026-05-13 13:17:56] Falha ao escrever TEX de modelos em <PROJECT_DIR>/resultados/modelos_bloco_a: `modelsummary could not extract the required information from a model of class
+  "fixest". The package tried a sequence of 2 helper functions to extract estimates:
+  
+  parameters::parameters(model)
+  broom::tidy(model)
+  
+  To draw a table, one of these commands must return a `data.frame` with a column named
+  "term". The `modelsummary` website explains how to summarize unsupported models or add
+  support for new models yourself: https://modelsummary.com/vignettes/modelsummary.html
+  
+  These errors messages were generated during extraction:
+  
+  `parameters::parameters(model)` did not return a valid data.frame.
+`broom::tidy(model)` did not return a valid data.frame.
+[2026-05-13 13:17:56] Arquivo final escrito: resultados/modelos_bloco_a.html
+[2026-05-13 13:17:56] Arquivo final escrito: resultados/modelos_bloco_a.tex
+[2026-05-13 13:17:58] Arquivo final escrito: resultados/modelos_bloco_b_coeficientes.csv
+[2026-05-13 13:18:01] Arquivo final escrito: resultados/modelos_bloco_b.html
+[2026-05-13 13:18:01] Arquivo final escrito: resultados/modelos_bloco_b.tex
+[2026-05-13 13:18:01] MÓDULO 7 — Análise espacial.
+[2026-05-13 13:28:36]   Bloco espacial concluído.
+[2026-05-13 13:28:36] Arquivo final escrito: logs/resumo_execucao.txt
+[2026-05-13 13:28:36] Execução concluída com sucesso.

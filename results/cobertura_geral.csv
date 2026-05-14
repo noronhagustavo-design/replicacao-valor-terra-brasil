@@ -1,0 +1,9 @@
+base,n_obs,n_municipios,ano_min,ano_max
+vti_incra_obs,16528,5571,2017,2024
+vti_incra_proxy_2023,5571,5571,2023,2023
+vtn_fiscal_long,15777,2640,2023,2023
+vtn_fiscal_wide,2640,2640,2023,2023
+public_panel_sidra,22284,5571,2017,2024
+panel_incra,16528,5571,2017,2024
+cross_2023_all,5571,5571,2023,2023
+cross_2023_fiscal,2640,2640,2023,2023

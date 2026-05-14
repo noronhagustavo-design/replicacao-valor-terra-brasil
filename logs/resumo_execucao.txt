@@ -1,0 +1,18 @@
+RESUMO DA EXECUÇÃO
+Diretório do projeto: <PROJECT_DIR>
+Anos observados do INCRA: 2017, 2022, 2024
+Ano fiscal: 2023
+USE_INTERPOLATED_PIB_CONTROLS: TRUE
+Módulo 6 executado: TRUE
+Módulo 7 executado: TRUE
+
+ARQUIVOS-CHAVE ESPERADOS:
+- resultados/modelos_bloco_a.html
+- resultados/modelos_bloco_b.html
+- resultados/cobertura_geral.csv
+- resultados/modelos_bloco_a_coeficientes.csv
+- resultados/modelos_bloco_b_coeficientes.csv
+- dados_tratados/panel_incra.csv
+- dados_tratados/cross_2023_fiscal.csv
+- resultados/moran.csv (se espacial rodar)
+- resultados/modelo_sar.txt (se SAR rodar)

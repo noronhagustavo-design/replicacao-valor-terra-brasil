@@ -1,0 +1,30 @@
+
+Call:spatialreg::lagsarlm(formula = log_vti_incra_ha ~ log_vprod_ha + 
+    share_agro_pib_ctrl + log_pib_total_ctrl, data = sf::st_drop_geometry(spatial_nonmiss), 
+    listw = lw)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-2.225728 -0.072432  0.010850  0.072156  2.751432 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                      Estimate Std. Error z value              Pr(>|z|)
+(Intercept)         -0.1957334  0.0551664 -3.5481             0.0003881
+log_vprod_ha         0.0134380  0.0030823  4.3598     0.000013020399190
+share_agro_pib_ctrl  0.1810049  0.0259047  6.9873     0.000000000002801
+log_pib_total_ctrl   0.0254596  0.0028805  8.8387 < 0.00000000000000022
+
+Rho: 0.95598, LR test value: 13655, p-value: < 0.000000000000000222
+Asymptotic standard error: 0.0033963
+    z-value: 281.47, p-value: < 0.000000000000000222
+Wald statistic: 79228, p-value: < 0.000000000000000222
+
+Log likelihood: -1239.119 for lag model
+ML residual variance (sigma squared): 0.068351, (sigma: 0.26144)
+Number of observations: 5502 
+Number of parameters estimated: 6 
+AIC: 2490.2, (AIC for lm: 16143)
+LM test for residual autocorrelation
+test value: 153.78, p-value: < 0.000000000000000222
+

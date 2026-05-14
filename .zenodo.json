@@ -1,0 +1,36 @@
+{
+  "title": "Replicação — Valor da terra, cadastro rural e função social da propriedade no Brasil",
+  "description": "Repositório de replicação do artigo sobre valor da terra, cadastro rural e função social da propriedade no Brasil. Contém o script mestre em R, as planilhas originais (VTN INCRA e VTN Fiscal), bases processadas a partir do SIDRA/IBGE, resultados de modelos econométricos (OLS, efeitos fixos, primeiras diferenças e SAR), diagnósticos espaciais (Moran I) e figuras do trabalho.",
+  "creators": [
+    {
+      "name": "Souto Noronha, Gustavo",
+      "affiliation": "Pesquisador independente"
+    }
+  ],
+  "keywords": [
+    "economia agrária",
+    "valor da terra",
+    "VTN",
+    "INCRA",
+    "função social da propriedade",
+    "cadastro rural",
+    "Brasil",
+    "replicação",
+    "econometria espacial",
+    "SIDRA",
+    "IBGE"
+  ],
+  "license": "MIT",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "language": "por",
+  "version": "1.0.0",
+  "publication_date": "2026-05-14",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/noronhagustavo-design/replicacao-valor-terra-brasil",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

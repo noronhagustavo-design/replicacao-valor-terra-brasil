@@ -1,0 +1,47 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Bloco B/C — Cross-section fiscal 2023 e seleção},
+note{}={+ p \num{< 0.1}, * p \num{< 0.05}, ** p \num{< 0.01}, *** p \num{< 0.001}},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-11}{solid, black, 0.05em},
+hline{24}={1-11}{solid, black, 0.05em},
+hline{1}={1-11}{solid, black, 0.08em},
+hline{31}={1-11}{solid, black, 0.08em},
+column{2-11}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& B\_lavoura\_boa\_nivel & B\_lavoura\_boa\_gap\_incra & B\_lavoura\_boa\_gap\_fund & B\_pastagem\_nivel & B\_pastagem\_gap\_incra & B\_pastagem\_gap\_fund & B\_media\_produtiva\_nivel & B\_media\_produtiva\_gap\_incra & B\_media\_produtiva\_gap\_fund & C\_selecao\_logit \\
+(Intercept) & \num{7.586}*** & \num{-0.756}*** & \num{0.756}*** & \num{7.072}*** & \num{-1.306}*** & \num{0.206}*** & \num{6.990}*** & \num{-1.095}*** & \num{0.416}*** & \num{-2.754}*** \\
+& (\num{0.128}) & (\num{0.047}) & (\num{0.061}) & (\num{0.166}) & (\num{0.029}) & (\num{0.045}) & (\num{0.125}) & (\num{0.027}) & (\num{0.045}) & (\num{0.601}) \\
+log\_vprod\_ha & \num{0.231}*** &  &  & \num{0.226}*** &  &  & \num{0.259}*** &  &  &  \\
+& (\num{0.014}) &  &  & (\num{0.018}) &  &  & (\num{0.014}) &  &  &  \\
+regiao = Nordeste & \num{-0.612}*** & \num{0.962}*** & \num{-0.144} & \num{-0.652}*** & \num{0.954}*** & \num{-0.187} & \num{-0.629}*** & \num{0.867}*** & \num{-0.210}+ &  \\
+& (\num{0.135}) & (\num{0.204}) & (\num{0.134}) & (\num{0.128}) & (\num{0.189}) & (\num{0.129}) & (\num{0.128}) & (\num{0.188}) & (\num{0.124}) &  \\
+regiao = Norte & \num{-0.657}*** & \num{0.095} & \num{-0.324}** & \num{-0.566}*** & \num{0.190}*** & \num{-0.233}** & \num{-0.615}*** & \num{0.126}* & \num{-0.296}*** &  \\
+& (\num{0.084}) & (\num{0.078}) & (\num{0.099}) & (\num{0.063}) & (\num{0.055}) & (\num{0.082}) & (\num{0.069}) & (\num{0.060}) & (\num{0.085}) &  \\
+regiao = Sudeste & \num{-0.010} & \num{0.058} & \num{-0.506}*** & \num{0.146}*** & \num{0.197}*** & \num{-0.357}*** & \num{0.010} & \num{0.092}** & \num{-0.472}*** &  \\
+& (\num{0.057}) & (\num{0.051}) & (\num{0.069}) & (\num{0.040}) & (\num{0.036}) & (\num{0.056}) & (\num{0.039}) & (\num{0.033}) & (\num{0.055}) &  \\
+regiao = Sul & \num{1.451}*** & \num{0.649}*** & \num{1.645}*** & \num{1.183}*** & \num{0.388}*** & \num{1.360}*** & \num{1.352}*** & \num{0.546}*** & \num{1.524}*** &  \\
+& (\num{0.056}) & (\num{0.053}) & (\num{0.073}) & (\num{0.053}) & (\num{0.052}) & (\num{0.069}) & (\num{0.040}) & (\num{0.037}) & (\num{0.060}) &  \\
+log\_pib\_total\_ctrl &  &  &  &  &  &  &  &  &  & \num{0.210}*** \\
+&  &  &  &  &  &  &  &  &  & (\num{0.031}) \\
+factor(regiao)Nordeste &  &  &  &  &  &  &  &  &  & \num{-5.150}*** \\
+&  &  &  &  &  &  &  &  &  & (\num{0.205}) \\
+factor(regiao)Norte &  &  &  &  &  &  &  &  &  & \num{-2.548}*** \\
+&  &  &  &  &  &  &  &  &  & (\num{0.161}) \\
+factor(regiao)Sudeste &  &  &  &  &  &  &  &  &  & \num{1.000}*** \\
+&  &  &  &  &  &  &  &  &  & (\num{0.142}) \\
+factor(regiao)Sul &  &  &  &  &  &  &  &  &  & \num{-1.239}*** \\
+&  &  &  &  &  &  &  &  &  & (\num{0.128}) \\
+Num.Obs. & \num{2570} & \num{2489} & \num{2570} & \num{2578} & \num{2497} & \num{2578} & \num{2587} & \num{2506} & \num{2587} & \num{5570} \\
+R2 & \num{0.386} & \num{0.124} & \num{0.376} & \num{0.251} & \num{0.029} & \num{0.256} & \num{0.394} & \num{0.101} & \num{0.367} &  \\
+R2 Adj. & \num{0.385} & \num{0.123} & \num{0.375} & \num{0.250} & \num{0.027} & \num{0.255} & \num{0.393} & \num{0.100} & \num{0.366} &  \\
+AIC & \num{6280.8} & \num{5475.7} & \num{7991.1} & \num{6804.0} & \num{6272.2} & \num{8302.0} & \num{5964.9} & \num{4988.1} & \num{7767.1} & \num{3941.1} \\
+BIC & \num{6315.9} & \num{5504.8} & \num{8020.4} & \num{6839.2} & \num{6301.3} & \num{8331.2} & \num{6000.0} & \num{5017.3} & \num{7796.4} & \num{3980.8} \\
+Log.Lik. &  &  &  &  &  &  &  &  &  & \num{-1964.528} \\
+RMSE & \num{0.82} & \num{0.73} & \num{1.14} & \num{0.90} & \num{0.85} & \num{1.21} & \num{0.76} & \num{0.65} & \num{1.08} & \num{0.33} \\
+\end{talltblr}
+\end{table}

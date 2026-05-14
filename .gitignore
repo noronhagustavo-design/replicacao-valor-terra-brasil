@@ -1,0 +1,38 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rcheck/
+.Rapp.history
+.Renviron
+
+# Artefatos de execução locais
+projeto_terra_execucao_v9/
+**/checkpoints/
+**/log_execucao_*.txt
+!logs/log_execucao.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Temporários
+*.tmp
+*.bak
+*.swp
+*~
+
+# Credenciais e segredos
+.env
+.env.*
+*.key
+*.pem
+*_secret*
+*_token*
+credentials*
